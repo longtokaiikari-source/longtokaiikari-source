@@ -1,16 +1,36 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1f2540&height=200&section=header&text=Hi%20there&fontSize=64&fontColor=f4efe6&fontAlignY=38&animation=fadeIn" alt="Hi there banner" />
+</p>
 
-<!--
-**longtokaiikari-source/longtokaiikari-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">I'm Longtokai</h2>
+<h3 align="center">A developer from Vietnam 🇻🇳</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/longtokaiikari-source">
+    <img src="https://komarev.com/ghpvc/?username=longtokaiikari-source&label=Profile+views&style=flat-square&color=blue" alt="Profile views" />
+  </a>
+  <br>
+  <a href="https://github.com/longtokaiikari-source?tab=followers">
+    <img src="https://img.shields.io/github/followers/longtokaiikari-source?label=Followers&style=social" alt="GitHub followers" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 GitHub Stats:
+
+<div align="center">
+  <img height="180" src="./profile/top-langs.svg" alt="Top languages" />
+  <img height="180" src="./profile/stats.svg" alt="GitHub stats" />
+  <img width="100%" src="./profile/streak.svg" alt="GitHub streak" />
+</div>
+
+🏆 GitHub Summary
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=longtokaiikari-source&theme=2077" alt="GitHub profile summary" />
+</p>
+
+✍️ Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=true" alt="Random dev quote" />
+</p>
