@@ -41,12 +41,6 @@
   <img src="https://skillicons.dev/icons?i=kotlin,python,lua,git,github" alt="Tech stack" />
 </p>
 
-🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=longtokaiikari-source&theme=onedark&no-frame=true&row=1&column=6&margin-w=12" alt="GitHub trophies" />
-</p>
-
 💬 Contact
 
 <p align="center">
