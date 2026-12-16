@@ -5,8 +5,12 @@
 <h3 align="center">A developer from Vietnam 🇻🇳</h3>
 
 <p align="center">
+  <img src="./tokai-mascot.gif" width="120" alt="Tokai mascot counter" />
+</p>
+
+<p align="center">
   <a href="https://github.com/longtokaiikari-source">
-    <img src="https://count.getloli.com/@longtokaiikari-source?theme=miku" alt="Profile views" />
+    <img src="https://count.getloli.com/@longtokaiikari-source?theme=rule34" alt="Profile views" />
   </a>
   <br>
   <a href="https://github.com/longtokaiikari-source?tab=followers">
