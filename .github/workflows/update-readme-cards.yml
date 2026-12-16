@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=ambient_gradient&hide_border=true&layout=compact&langs_count=8
+          options: username=${{ github.repository_owner }}&show_icons=true&layout=compact&langs_count=8&bg_color=17171c&title_color=f4efe6&text_color=cfc7bb&icon_color=e05a5a&border_color=8c1c1f
           path: profile/top-langs.svg
           token: ${{ secrets.PAT }}
 
@@ -27,14 +27,14 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=ambient_gradient&count_private=true&include_all_commits=true
+          options: username=${{ github.repository_owner }}&show_icons=true&count_private=true&include_all_commits=true&bg_color=17171c&title_color=f4efe6&text_color=cfc7bb&icon_color=e05a5a&border_color=8c1c1f
           path: profile/stats.svg
           token: ${{ secrets.PAT }}
 
       - name: Generate streak card
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=ambient-gradient
+          options: user=${{ github.repository_owner }}&background=17171c&border=8c1c1f&stroke=8c1c1f&ring=e05a5a&fire=e05a5a&currStreakNum=f4efe6&sideNums=f4efe6&currStreakLabel=e05a5a&sideLabels=cfc7bb&dates=cfc7bb
           path: profile/streak.svg
           token: ${{ secrets.PAT }}
 
