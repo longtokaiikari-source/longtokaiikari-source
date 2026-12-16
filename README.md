@@ -26,20 +26,22 @@
 
 <h3 align="center">GitHub stats</h3>
 
-<div align="center">
-  <img height="180" src="./profile/top-langs.svg?v=2" alt="Top languages" />
-  <img height="180" src="./profile/stats.svg?v=2" alt="GitHub stats" />
-  <img width="100%" src="./profile/streak.svg?v=2" alt="GitHub streak" />
-</div>
+<p align="center">
+  <img width="420" src="./profile/top-langs.svg?v=2" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="420" src="./profile/stats.svg?v=2" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img width="420" src="./profile/streak.svg?v=2" alt="GitHub streak" />
+</p>
 
 <h3 align="center">GitHub summary</h3>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=longtokaiikari-source&theme=2077" alt="GitHub profile summary" />
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" alt="Random dev quote" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=longtokaiikari-source&theme=2077&v=2" alt="GitHub profile summary" />
 </p>
 
 <p align="center">
