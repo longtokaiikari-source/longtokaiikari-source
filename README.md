@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/longtokaiikari-source">
-    <img src="https://komarev.com/ghpvc/?username=longtokaiikari-source&label=Profile+views&style=flat-square&color=blue" alt="Profile views" />
+    <img src="https://count.getloli.com/@longtokaiikari-source?theme=miku" alt="Profile views" />
   </a>
   <br>
   <a href="https://github.com/longtokaiikari-source?tab=followers">
