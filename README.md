@@ -27,9 +27,9 @@
 <h3 align="center">GitHub stats</h3>
 
 <div align="center">
-  <img height="180" src="./profile/top-langs.svg" alt="Top languages" />
-  <img height="180" src="./profile/stats.svg" alt="GitHub stats" />
-  <img width="100%" src="./profile/streak.svg" alt="GitHub streak" />
+  <img height="180" src="./profile/top-langs.svg?v=2" alt="Top languages" />
+  <img height="180" src="./profile/stats.svg?v=2" alt="GitHub stats" />
+  <img width="100%" src="./profile/streak.svg?v=2" alt="GitHub streak" />
 </div>
 
 <h3 align="center">GitHub summary</h3>
