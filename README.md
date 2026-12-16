@@ -54,3 +54,7 @@
     <img src="https://img.shields.io/badge/Discord-Join_my_server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join my Discord" />
   </a>
 </p>
+
+<p align="right">
+  <img src="./tokai-hub-logo.png" width="70" alt="TOKAI HUB logo" />
+</p>
